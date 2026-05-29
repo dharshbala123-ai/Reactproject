@@ -1,0 +1,91 @@
+.about-page{
+
+  min-height:100vh;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  padding:40px;
+
+  background:
+  linear-gradient(
+    135deg,
+    #fc466b,
+    #3f5efb
+  );
+}
+
+.about-card{
+
+  width:80%;
+  max-width:900px;
+
+  background:
+  rgba(255,255,255,0.12);
+
+  backdrop-filter:blur(12px);
+
+  border-radius:30px;
+
+  padding:50px;
+
+  color:white;
+
+  text-align:center;
+
+  box-shadow:
+  0 10px 30px rgba(0,0,0,0.3);
+}
+
+.about-card h1{
+
+  font-size:55px;
+
+  margin-bottom:25px;
+}
+
+.about-card p{
+
+  font-size:22px;
+
+  line-height:1.8;
+
+  margin-bottom:40px;
+}
+
+.features{
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(180px,1fr));
+
+  gap:20px;
+}
+
+.feature-box{
+
+  padding:30px;
+
+  border-radius:20px;
+
+  background:
+  rgba(255,255,255,0.15);
+
+  transition:0.3s;
+}
+
+.feature-box:hover{
+
+  transform:
+  translateY(-10px);
+
+  background:
+  rgba(255,255,255,0.25);
+}
+
+.feature-box h3{
+
+  font-size:22px;
+}

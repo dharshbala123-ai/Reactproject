@@ -1,0 +1,21 @@
+.footer{
+  background:black;
+
+  color:white;
+
+  padding:30px;
+
+  text-align:center;
+}
+
+.socials{
+  margin-top:15px;
+
+  font-size:25px;
+}
+
+.socials svg{
+  margin:0 10px;
+
+  cursor:pointer;
+}

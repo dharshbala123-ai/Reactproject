@@ -1,0 +1,26 @@
+.loader-box{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  height:300px;
+}
+
+.loader{
+  width:60px;
+  height:60px;
+
+  border:8px solid white;
+  border-top:8px solid #ff0080;
+
+  border-radius:50%;
+
+  animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+
+  100%{
+    transform:rotate(360deg);
+  }
+}

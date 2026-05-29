@@ -1,0 +1,87 @@
+.checkout-page{
+
+  min-height:100vh;
+
+  display:flex;
+
+  justify-content:center;
+  align-items:center;
+
+  background:
+  linear-gradient(
+    135deg,
+    #141e30,
+    #243b55
+  );
+}
+
+.checkout-form{
+
+  width:400px;
+
+  background:
+  rgba(255,255,255,0.1);
+
+  backdrop-filter:blur(10px);
+
+  padding:40px;
+
+  border-radius:25px;
+
+  display:flex;
+
+  flex-direction:column;
+
+  gap:20px;
+}
+
+.checkout-form h1{
+
+  color:white;
+
+  text-align:center;
+}
+
+.checkout-form input,
+.checkout-form textarea{
+
+  padding:15px;
+
+  border:none;
+
+  border-radius:15px;
+
+  outline:none;
+
+  font-size:16px;
+}
+
+.checkout-form textarea{
+
+  height:100px;
+
+  resize:none;
+}
+
+.checkout-form button{
+
+  padding:15px;
+
+  border:none;
+
+  border-radius:40px;
+
+  background:
+  linear-gradient(
+    90deg,
+    #ff0080,
+    #7928ca
+  );
+
+  color:white;
+
+  font-size:18px;
+  font-weight:bold;
+
+  cursor:pointer;
+}

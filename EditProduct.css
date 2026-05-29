@@ -1,0 +1,88 @@
+.edit-page{
+
+  min-height:100vh;
+
+  display:flex;
+
+  justify-content:center;
+  align-items:center;
+
+  background:
+  linear-gradient(
+    135deg,
+    #f0bde7,
+    #eff1f3
+  );
+}
+
+.edit-form{
+
+  width:450px;
+
+  background:
+  rgba(234, 229, 229, 0.1);
+
+  backdrop-filter:blur(10px);
+
+  padding:40px;
+
+  border-radius:25px;
+
+  display:flex;
+
+  flex-direction:column;
+
+  gap:20px;
+}
+
+.edit-form h1{
+
+  text-align:center;
+
+  color:white;
+}
+
+.edit-form input,
+.edit-form textarea{
+
+  padding:15px;
+
+  border:none;
+
+  border-radius:15px;
+
+  outline:none;
+
+  font-size:16px;
+}
+
+.edit-form textarea{
+
+  height:120px;
+
+  resize:none;
+}
+
+.edit-form button{
+
+  padding:15px;
+
+  border:none;
+
+  border-radius:40px;
+
+  background:
+  linear-gradient(
+    90deg,
+    #00c6ff,
+    #0072ff
+  );
+
+  color:white;
+
+  font-size:18px;
+
+  font-weight:bold;
+
+  cursor:pointer;
+}
